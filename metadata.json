@@ -1,0 +1,6 @@
+{
+  "name": "Society Connect",
+  "description": "Enterprise-grade smart society management and resident gate security solution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
